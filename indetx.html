@@ -4,21 +4,44 @@
   <meta charset="UTF-8">
   <!-- koppling till css-->
   <link rel="stylesheet" href="css/style.css">
+  <title></title>
 </head>
 <body>
-<h1>Mini Guessing Game</h1>
-<p>Guess number  between 1 and 5</p>
+<h1>Guessing Game</h1>
+<p>Guess a number  between 1 and 10. You have 3 attempts!</p>
 <!-- tom ruta för användarsvar,en knapp,svar dyker upp nedan
  Id till document.getElementId i JS
  knappfunktion i HTML som säger till
  JS starta function gissa nummer
  Id, onclick, function
  Endast siffror som svar annars rejectar?-->
+<label for="number">Guess a number between 1 and 10.
+  You have 3 attempts and can send your score once completed the gam:</label>
+
+<input
+  type="number"
+  id="number"
+  number="number"
+  required
+  minlength="1"
+  maxlength="2"
+  size="10" />
 <button>Guess</button>
-<input type="number" id="Guess">
 
-<p>Result</p>
+<p>Attempts left:</p>
+<p>Score</p>
 
+<label for="name">Name:</label>
+
+<input
+  type="text"
+  id="name"
+  name="name"
+  required
+  minlength="1"
+  maxlength="20"
+  size="10" />
+<button>Save and send score</button>
 
 <!-- html och js koppling -->
 <script src="js/app.js"></script>

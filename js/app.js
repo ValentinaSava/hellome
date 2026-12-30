@@ -1,7 +1,22 @@
 
-  // Hämta talet som användaren skrev i rutan mellan 1-15
 
-  // random nummer är rätt, nollställer efter trätt svar? formel:
+ //const för..? koppla ihop med getelementbyId
+ let RandomWinner
+ Math.floor(Math.random() * 10) + 1)
 
-  /* Kolla om gissningen är rätt eller fel med if/else, ===?,
-  om svar motsvar annat än siffra 1-inget svar dyker upp*/
+
+ let AttemptsLeft
+ let Score
+
+ const GuessNumber
+ addEventListener
+ //guess button
+
+   .valueOf()
+ //läs av användare gissning?
+
+ //if else if else
+
+
+
+ //fetch() POST

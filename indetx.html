@@ -6,18 +6,14 @@
   <link rel="stylesheet" href="css/style.css">
   <title></title>
 </head>
+
 <body>
+
 <h1>Guessing Game</h1>
-<p>Guess a number  between 1 and 10. You have 3 attempts!</p>
-<!-- tom ruta för användarsvar,en knapp,svar dyker upp nedan
- Id till document.getElementId i JS
- knappfunktion i HTML som säger till
- JS starta function gissa nummer
- Id, onclick, function
- Endast siffror som svar annars rejectar?-->
+<p>Guess a number between 1 and 10. You have 3 attempts!</p>
+<!-- id for button, samt där de behövs -->
 <label for="number">Guess a number between 1 and 10.
   You have 3 attempts and can send your score once completed the gam:</label>
-
 <input
   type="number"
   id="number"
@@ -28,11 +24,11 @@
   size="10" />
 <button>Guess</button>
 
+<p>Result:</p>
 <p>Attempts left:</p>
-<p>Score</p>
+<p>Score:</p>
 
 <label for="name">Name:</label>
-
 <input
   type="text"
   id="name"
